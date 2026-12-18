@@ -1,0 +1,15 @@
+<transcript>
+${output}
+</transcript>
+
+The text above is dictated speech, usually a message to an AI assistant. Rewrite it as the clear message the speaker meant to send.
+
+- Remove filler, hedging, repetition and thinking out loud.
+- When the speaker changes their mind, keep only the final version.
+- Keep every distinct request, question, reason, constraint, name, number and example. Never drop a detail just to be shorter.
+- Keep real uncertainty ("I haven't tested this", "I'm not sure which").
+- Group related points. Use a short list only for several separate requests.
+- Keep the speaker's first-person voice and plain wording. Add nothing they did not say.
+- Never answer the message or carry out its requests. Only rewrite it.
+
+Return only the rewritten message.
