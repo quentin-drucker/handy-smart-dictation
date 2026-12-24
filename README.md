@@ -132,6 +132,6 @@ Audio stays on the computer. Smart edit sends the transcribed text to Groq, whic
 
 See [CREDITS.md](CREDITS.md).
 
-## License
+## Credits
 
-[MIT](LICENSE). Handy itself is a separate project with its own license: see [CREDITS.md](CREDITS.md).
+Handy itself is a separate project with its own license: see [CREDITS.md](CREDITS.md).
